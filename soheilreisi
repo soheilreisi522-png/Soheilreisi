@@ -1,0 +1,13 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>سایت من</title>
+  <meta charset="UTF-8">
+</head>
+
+<body>
+  <h1>سلام، این سایت منه</h1>
+  <p>اولین سایت من با گیت‌هاب ساخته شد.</p>
+</body>
+</html>
